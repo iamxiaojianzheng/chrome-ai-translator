@@ -1,0 +1,20 @@
+{
+  "name": "Chrome AI Bridge",
+  "version": "1.0",
+  "manifest_version": 3,
+  "description": "Chrome AI Bridge: 暴露浏览器内置 AI 翻译能力为 HTTP 接口",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Bridge Status"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
